@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+outputs/
+checkpoints/
+
+# React
+node_modules/
+dist/
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
